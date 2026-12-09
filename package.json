@@ -1,0 +1,31 @@
+{
+  "name": "curso-intensivo-jsts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EdgarGmz/curso-intensivo-JsTs.git"
+  },
+  "keywords": [],
+  "author": "Edgar Gmz",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EdgarGmz/curso-intensivo-JsTs/issues"
+  },
+  "homepage": "https://github.com/EdgarGmz/curso-intensivo-JsTs#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^3.2.7"
+  }
+}
